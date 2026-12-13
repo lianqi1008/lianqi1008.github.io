@@ -205,7 +205,7 @@ a:focus-visible {
   padding: 0.2em 0.5em;
   border: 0;
   border-radius: 3px !important;
-  background-color: #004de2 !important; /* Override inline venue colors. */
+  background-color: #236478 !important; /* Override inline venue colors. */
   color: #fff;
   font:
     12px/1.4 Georgia,
