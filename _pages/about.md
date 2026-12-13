@@ -49,24 +49,26 @@ My research focuses on <span class="research-highlight">LLM post-training</span>
   <div class="experience-item">
     <img class="experience-logo" src="{{ '/assets/img/logos/sjtu.png' | relative_url }}" alt="Shanghai Jiao Tong University logo" loading="lazy" />
     <div class="experience-body">
+      <div class="experience-org"><strong>Shanghai Jiao Tong University</strong></div>
       <div class="experience-role">Ph.D. in Information and Communication Engineering</div>
-      <div class="experience-org">Shanghai Jiao Tong University · Advisors: Prof. Guo Lu and Prof. Wenjun Zhang</div>
+      <div class="experience-details">Advisors: Prof. Guo Lu and Prof. Wenjun Zhang</div>
     </div>
     <div class="experience-date">Sep 2025 – Present</div>
   </div>
   <div class="experience-item">
     <img class="experience-logo" src="{{ '/assets/img/logos/bjtu.png' | relative_url }}" alt="Beijing Jiaotong University logo" loading="lazy" />
     <div class="experience-body">
+      <div class="experience-org"><strong>Beijing Jiaotong University</strong></div>
       <div class="experience-role">M.S. in Information and Communication Engineering</div>
-      <div class="experience-org">Beijing Jiaotong University · Advisors: Prof. Huihui Bai and Prof. Yao Zhao</div>
+      <div class="experience-details">Advisors: Prof. Huihui Bai and Prof. Yao Zhao</div>
     </div>
     <div class="experience-date">Sep 2022 – Jun 2025</div>
   </div>
   <div class="experience-item">
     <img class="experience-logo" src="{{ '/assets/img/logos/whut.png' | relative_url }}" alt="Wuhan University of Technology logo" loading="lazy" />
     <div class="experience-body">
+      <div class="experience-org"><strong>Wuhan University of Technology</strong></div>
       <div class="experience-role">B.S. in Software Engineering</div>
-      <div class="experience-org">Wuhan University of Technology</div>
     </div>
     <div class="experience-date">Sep 2018 – Jun 2022</div>
   </div>
@@ -78,16 +80,18 @@ My research focuses on <span class="research-highlight">LLM post-training</span>
   <div class="experience-item">
     <img class="experience-logo" src="{{ '/assets/img/logos/shanghai-ai-lab.png' | relative_url }}" alt="Shanghai AI Laboratory logo" loading="lazy" />
     <div class="experience-body">
+      <div class="experience-org"><strong>Shanghai Artificial Intelligence Laboratory (Shanghai AI Lab)</strong></div>
       <div class="experience-role">Research Intern</div>
-      <div class="experience-org">Shanghai Artificial Intelligence Laboratory (Shanghai AI Lab) · Foundational Research Lab</div>
+      <div class="experience-details">Foundational Research Lab</div>
     </div>
     <div class="experience-date">Aug 2025 – Present</div>
   </div>
   <div class="experience-item">
     <img class="experience-logo" src="{{ '/assets/img/logos/xiaohongshu.png' | relative_url }}" alt="Xiaohongshu logo" loading="lazy" />
     <div class="experience-body">
+      <div class="experience-org"><strong>Xiaohongshu</strong></div>
       <div class="experience-role">Research Intern</div>
-      <div class="experience-org">Xiaohongshu · Applied Algorithms & Content Understanding Group</div>
+      <div class="experience-details">Applied Algorithms & Content Understanding Group</div>
     </div>
     <div class="experience-date">Jul 2024 – Jul 2025</div>
   </div>

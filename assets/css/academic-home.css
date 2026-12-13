@@ -145,11 +145,13 @@ a:focus-visible {
   min-width: 0;
 }
 .experience-role {
-  font-weight: bold;
-  margin-bottom: 0.5em;
+  font-weight: 400;
 }
 .experience-org {
-  margin-bottom: 0.5em;
+  margin-bottom: 0.35em;
+}
+.experience-details {
+  margin-top: 0.25em;
 }
 .experience-date {
   grid-column: 2;
@@ -195,19 +197,22 @@ a:focus-visible {
 }
 .publications .bibliography .abbr abbr {
   position: absolute;
-  top: 8px;
-  left: 8px;
+  top: 0.5em;
+  left: 0.5em;
   z-index: 1;
-  padding: 3px 8px;
+  display: inline-block;
+  width: auto !important; /* Override the theme badge’s w-100 utility. */
+  padding: 0.2em 0.5em;
   border: 0;
-  border-radius: 3px;
-  background: #004de2;
+  border-radius: 3px !important;
+  background-color: #004de2 !important; /* Override inline venue colors. */
   color: #fff;
   font:
     12px/1.4 Georgia,
     serif;
 }
-.publications .bibliography .abbr abbr a {
+.publications .bibliography .abbr abbr a,
+.publications .bibliography .abbr abbr div {
   color: #fff;
 }
 .publications .bibliography .row > div:not(.abbr) {
