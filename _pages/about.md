@@ -33,11 +33,9 @@ latest_posts:
 
 ## About Me
 
-I am a Ph.D. student in Information and Communication Engineering at **[Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/)**, advised by **<u>Prof. Guo Lu</u>** and **<u>Prof. Wenjun Zhang</u>**. I received my M.S. degree from Beijing Jiaotong University and my B.S. degree from Wuhan University of Technology.
+I am a Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang. I received my M.S. from Beijing Jiaotong University and B.S. from Wuhan University of Technology.
 
-My research focuses on <span class="research-highlight">LLM post-training</span> and <span class="research-highlight">AIGC</span> — aligning and enhancing large models after pre-training, and building generative models for visual and multimodal content.
-
-<div class="intro-spacer"></div>
+My research focuses on multimodal models and agentic generation, with an interest in multimodal understanding and agent-driven visual content creation.
 
 ## News
 
@@ -113,6 +111,7 @@ My research focuses on <span class="research-highlight">LLM post-training</span>
 
 <div class="visitor-map">
   <div class="visitor-map-widget" id="visitor-map-slot"></div>
+  <a href="https://mapmyvisitors.com/web/1c7jt" target="_blank" rel="noopener noreferrer">Visitor statistics</a>
 </div>
 
 <script>

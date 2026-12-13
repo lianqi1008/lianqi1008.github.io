@@ -15,8 +15,8 @@ html {
 body {
   box-sizing: border-box;
   max-width: 1000px;
-  margin: 30px auto;
-  padding: 35px 50px 30px;
+  margin: 16px auto;
+  padding: 20px 50px 30px;
   background: #fff;
   color: #000;
   font:
@@ -49,7 +49,7 @@ a:focus-visible {
   outline-offset: 3px;
 }
 .post-header {
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 .post-header .post-title {
   margin: 0;
@@ -96,12 +96,6 @@ a:focus-visible {
     bold 1.5rem/1 Georgia,
     "Times New Roman",
     serif;
-}
-.intro-spacer {
-  display: none;
-}
-.research-highlight {
-  font-weight: bold;
 }
 .news .table {
   width: 100%;
@@ -170,39 +164,42 @@ a:focus-visible {
   border: 0;
   background: transparent;
 }
-.publications .bibliography > li > .row {
+.publications ol.bibliography > li > .row {
   display: flex;
   align-items: flex-start;
   flex-wrap: nowrap;
   gap: 2em;
   margin: 0;
 }
-.publications .bibliography .abbr {
+.publications ol.bibliography > li .abbr {
   position: relative;
+  display: block;
   flex: 0 0 40%;
   width: 40%;
   max-width: 40%;
   padding: 0;
 }
-.publications .bibliography .abbr figure {
+.publications ol.bibliography > li .abbr figure {
   margin: 0;
 }
-.publications .bibliography .abbr .preview {
+.publications ol.bibliography > li .abbr .preview {
   display: block;
   width: 100%;
   max-width: 100%;
   height: auto;
+  margin: 0;
   border-radius: 0 !important;
   box-shadow: 3px 3px 6px #888;
 }
-.publications .bibliography .abbr abbr {
+.publications ol.bibliography > li .abbr abbr {
   position: absolute;
   top: 0;
+  right: auto;
   left: 0;
   z-index: 1;
   display: inline-block;
-  width: auto !important; /* Override the theme badge’s w-100 utility. */
-  max-width: 100%;
+  width: auto !important;
+  max-width: max-content !important; /* Constrain the compatibility layer’s important w-100 utility. */
   box-sizing: border-box;
   margin: 0;
   padding: 0.3em 0.65em;
@@ -217,11 +214,11 @@ a:focus-visible {
   text-decoration: none;
   white-space: nowrap;
 }
-.publications .bibliography .abbr abbr a,
-.publications .bibliography .abbr abbr div {
+.publications ol.bibliography > li .abbr abbr a,
+.publications ol.bibliography > li .abbr abbr div {
   color: #fff;
 }
-.publications .bibliography .row > div:not(.abbr) {
+.publications ol.bibliography > li .row > div:not(.abbr) {
   flex: 1;
   min-width: 0;
   max-width: none;
@@ -281,6 +278,9 @@ a:focus-visible {
 }
 .visitor-map {
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
   justify-content: center;
   margin-top: 2em;
 }
@@ -291,8 +291,8 @@ a:focus-visible {
 }
 @media (max-width: 768px) {
   body {
-    margin: 12px auto;
-    padding: 24px 18px;
+    margin: 8px auto;
+    padding: 16px 18px;
   }
   .academic-intro {
     flex-direction: column;
@@ -313,16 +313,16 @@ a:focus-visible {
   .experience-date {
     grid-column: 1;
   }
-  .publications .bibliography > li > .row {
+  .publications ol.bibliography > li > .row {
     flex-direction: column;
     gap: 1em;
   }
-  .publications .bibliography .abbr {
-    flex-basis: auto;
+  .publications ol.bibliography > li .abbr {
+    flex: none;
     width: 100%;
     max-width: 100%;
   }
-  .publications .bibliography .row > div:not(.abbr) {
+  .publications ol.bibliography > li .row > div:not(.abbr) {
     flex: auto;
     width: 100%;
   }
