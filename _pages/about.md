@@ -33,7 +33,7 @@ latest_posts:
 
 ## About Me
 
-I am a Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang. I received my M.S. from Beijing Jiaotong University and B.S. from Wuhan University of Technology.
+I am a Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.
 
 My research focuses on multimodal models and agentic generation, with an interest in multimodal understanding and agent-driven visual content creation.
 
@@ -110,21 +110,11 @@ My research focuses on multimodal models and agentic generation, with an interes
 - Reviewer, ECCV 2026
 
 <div class="visitor-map">
-  <div class="visitor-map-widget" id="visitor-map-slot"></div>
+  <a class="visitor-map-widget" href="https://mapmyvisitors.com/web/1c7jt" target="_blank" rel="noopener noreferrer" aria-label="View visitor map and statistics">
+    <img src="https://mapmyvisitors.com/map.png?d=bAefpmVuRiVpGsSfQjKwQGdUZ9Y8uxzWP_XtyVb97DA&amp;cl=ffffff" alt="Visitor map" width="300" height="150" loading="lazy" />
+  </a>
   <a href="https://mapmyvisitors.com/web/1c7jt" target="_blank" rel="noopener noreferrer">Visitor statistics</a>
 </div>
-
-<script>
-  /* dynamically inserted scripts load async and never block page parsing,
-     so inject right away instead of waiting for the window load event */
-  (function () {
-    var s = document.createElement("script");
-    s.type = "text/javascript";
-    s.id = "mapmyvisitors";
-    s.src = "https://mapmyvisitors.com/map.js?d=bAefpmVuRiVpGsSfQjKwQGdUZ9Y8uxzWP_XtyVb97DA";
-    document.getElementById("visitor-map-slot").appendChild(s);
-  })();
-</script>
 
 <!-- GoatCounter page-view counter (private dashboard at https://YOURCODE.goatcounter.com) -->
 <script data-goatcounter="https://lianqi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

@@ -8,22 +8,22 @@
 "Vision":
   color: "#009f36"
 
-"KDD":
+"KDD 2026":
   url: https://kdd.org/
-  color: "#005f73"
+  color: "#74384c"
 
-"ICLR":
+"ICLR 2025":
   url: https://iclr.cc/
-  color: "#0a9396"
+  color: "#74384c"
 
-"NeurIPS":
+"NeurIPS 2025":
   url: https://neurips.cc/
-  color: "#9b2226"
+  color: "#74384c"
 
-"CVPR":
+"CVPR 2026":
   url: https://cvpr.thecvf.com/
-  color: "#ca6702"
+  color: "#74384c"
 
-"PR":
+"PR 2026":
   url: https://www.sciencedirect.com/journal/pattern-recognition
-  color: "#3a0ca3"
+  color: "#74384c"

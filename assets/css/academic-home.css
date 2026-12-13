@@ -3,11 +3,11 @@
 html[data-theme="dark"] {
   color-scheme: light;
   --global-bg-color: #fff;
-  --global-text-color: #000;
-  --global-text-color-light: #555;
-  --global-theme-color: #527bbd;
-  --global-hover-color: #527bbd;
-  --global-divider-color: #aaa;
+  --global-text-color: #29272b;
+  --global-text-color-light: #6b6670;
+  --global-theme-color: #74384c;
+  --global-hover-color: #74384c;
+  --global-divider-color: #dedade;
 }
 html {
   background: #eee;
@@ -18,12 +18,13 @@ body {
   margin: 16px auto;
   padding: 20px 50px 30px;
   background: #fff;
-  color: #000;
+  color: #29272b;
   font:
-    16px/1.4 Georgia,
-    "Times New Roman",
-    "Songti SC",
-    serif;
+    16px/1.55 "Avenir Next",
+    "Helvetica Neue",
+    Arial,
+    "PingFang SC",
+    sans-serif;
 }
 body > header,
 body > footer {
@@ -38,14 +39,14 @@ body > .container[role="main"] {
 a,
 .post a,
 .post article a {
-  color: #527bbd;
+  color: #74384c;
   text-decoration: none;
 }
 a:hover {
   text-decoration: underline dotted;
 }
 a:focus-visible {
-  outline: 2px solid #527bbd;
+  outline: 2px solid #74384c;
   outline-offset: 3px;
 }
 .post-header {
@@ -53,12 +54,13 @@ a:focus-visible {
 }
 .post-header .post-title {
   margin: 0;
-  color: #000;
+  color: #29272b;
   font:
-    bold 2.15rem/1.05 Georgia,
-    "Times New Roman",
-    "Songti SC",
-    serif;
+    600 2.15rem/1.15 "Avenir Next",
+    "Helvetica Neue",
+    Arial,
+    "PingFang SC",
+    sans-serif;
 }
 .post-header .desc {
   display: none;
@@ -90,16 +92,18 @@ a:focus-visible {
   clear: both;
   margin: 0.7em 0 0.5em;
   padding: 0.8em 0 0.2em;
-  border-bottom: 1px solid #aaa;
-  color: #000;
+  border-bottom: 1px solid #dedade;
+  color: #29272b;
   font:
-    bold 1.5rem/1 Georgia,
-    "Times New Roman",
-    serif;
+    600 1.5rem/1.2 "Avenir Next",
+    "Helvetica Neue",
+    Arial,
+    "PingFang SC",
+    sans-serif;
 }
 .news .table {
   width: 100%;
-  color: #000;
+  color: #29272b;
 }
 .news .table th,
 .news .table td {
@@ -193,9 +197,9 @@ a:focus-visible {
 }
 .publications ol.bibliography > li .abbr abbr {
   position: absolute;
-  top: 0;
+  top: 8px;
   right: auto;
-  left: 0;
+  left: 8px;
   z-index: 1;
   display: inline-block;
   width: auto !important;
@@ -204,8 +208,8 @@ a:focus-visible {
   margin: 0;
   padding: 0.3em 0.65em;
   border: 0;
-  border-radius: 0 0 4px 0 !important;
-  background-color: #236478 !important; /* Override inline venue colors. */
+  border-radius: 4px !important;
+  background-color: #74384c !important; /* Override inline venue colors. */
   color: #fff;
   font:
     600 12px/1.4 Arial,
@@ -225,11 +229,12 @@ a:focus-visible {
   padding: 0;
   font-size: 15px;
 }
-.publications .title {
+.publications ol.bibliography > li .title {
   margin-bottom: 0.45em;
-  color: #000;
+  color: #29272b;
+  font-family: inherit;
   font-size: 1.08rem;
-  font-weight: bold;
+  font-weight: 600;
   line-height: 1.35;
 }
 .publications .author {
@@ -249,7 +254,7 @@ a:focus-visible {
   margin: 0.3em 0.6em 0.3em 0;
   border: 0;
   border-radius: 0;
-  color: #527bbd;
+  color: #74384c;
   font: inherit;
   box-shadow: none;
 }
@@ -287,7 +292,12 @@ a:focus-visible {
 .visitor-map-widget {
   width: 300px;
   max-width: 100%;
-  overflow: hidden;
+  display: block;
+}
+.visitor-map-widget img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 @media (max-width: 768px) {
   body {
