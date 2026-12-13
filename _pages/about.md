@@ -112,11 +112,7 @@ My research focuses on <span class="research-highlight">LLM post-training</span>
 - Reviewer, ECCV 2026
 
 <div class="visitor-map">
-  <!-- MapMyVisitors globe sizes itself to its parent element, so the
-       inner wrapper fixes the rendered globe at 150px.
-       perf: the widget is injected after window load so a slow
-       mapmyvisitors.com connection never delays page rendering. -->
-  <div class="visitor-globe" id="visitor-globe-slot"></div>
+  <div class="visitor-map-widget" id="visitor-map-slot"></div>
 </div>
 
 <script>
@@ -125,9 +121,9 @@ My research focuses on <span class="research-highlight">LLM post-training</span>
   (function () {
     var s = document.createElement("script");
     s.type = "text/javascript";
-    s.id = "mmvst_globe";
-    s.src = "https://mapmyvisitors.com/globe.js?d=bAefpmVuRiVpGsSfQjKwQGdUZ9Y8uxzWP_XtyVb97DA";
-    document.getElementById("visitor-globe-slot").appendChild(s);
+    s.id = "mapmyvisitors";
+    s.src = "https://mapmyvisitors.com/map.js?d=bAefpmVuRiVpGsSfQjKwQGdUZ9Y8uxzWP_XtyVb97DA";
+    document.getElementById("visitor-map-slot").appendChild(s);
   })();
 </script>
 

@@ -284,8 +284,8 @@ a:focus-visible {
   justify-content: center;
   margin-top: 2em;
 }
-.visitor-globe {
-  width: 150px;
+.visitor-map-widget {
+  width: 300px;
   max-width: 100%;
   overflow: hidden;
 }
