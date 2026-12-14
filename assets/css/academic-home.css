@@ -20,11 +20,11 @@ body {
   background: #fff;
   color: #29272b;
   font:
-    16px/1.55 "Avenir Next",
-    "Helvetica Neue",
-    Arial,
-    "PingFang SC",
-    sans-serif;
+    16px/1.4 Georgia,
+    "Times New Roman",
+    "Songti SC",
+    SimSun,
+    serif;
 }
 body > header,
 body > footer {
@@ -56,11 +56,11 @@ a:focus-visible {
   margin: 0;
   color: #29272b;
   font:
-    600 2.15rem/1.15 "Avenir Next",
-    "Helvetica Neue",
-    Arial,
-    "PingFang SC",
-    sans-serif;
+    bold 2.15rem/1.15 Georgia,
+    "Times New Roman",
+    "Songti SC",
+    SimSun,
+    serif;
 }
 .post-header .desc {
   display: none;
@@ -95,11 +95,11 @@ a:focus-visible {
   border-bottom: 1px solid #dedade;
   color: #29272b;
   font:
-    600 1.5rem/1.2 "Avenir Next",
-    "Helvetica Neue",
-    Arial,
-    "PingFang SC",
-    sans-serif;
+    bold 1.5rem/1.2 Georgia,
+    "Times New Roman",
+    "Songti SC",
+    SimSun,
+    serif;
 }
 .news .table {
   width: 100%;
@@ -234,7 +234,7 @@ a:focus-visible {
   color: #29272b;
   font-family: inherit;
   font-size: 1.08rem;
-  font-weight: 600;
+  font-weight: bold;
   line-height: 1.35;
 }
 .publications .author {
