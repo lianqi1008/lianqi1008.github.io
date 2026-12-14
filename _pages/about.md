@@ -33,13 +33,16 @@ latest_posts:
 
 ## About Me
 
-I am a Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.
+I am a second-year Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.
 
 My research focuses on multimodal models and agentic generation, with an interest in multimodal understanding and agent-driven visual content creation.
+
+{% comment %}
 
 ## News
 
 {% include news.liquid %}
+{% endcomment %}
 
 ## Education
 
