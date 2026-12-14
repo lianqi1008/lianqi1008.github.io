@@ -20,18 +20,16 @@ latest_posts:
 ---
 
 <div class="academic-intro">
-  <img class="academic-portrait" src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Anqi Li" width="120" height="120" />
-  <div>
-    <p><strong>Ph.D. Student<br />Shanghai Jiao Tong University</strong></p>
+  <div class="academic-identity">
+    <h1 class="academic-name">{{ site.first_name }} {{ site.last_name }} <span class="academic-name-cn">(李安琪)</span></h1>
     <p class="intro-links">
-      <a href="https://github.com/lianqi1008">[GitHub]</a>
-      <a href="https://scholar.google.com/citations?user=WLFHu5cAAAAJ&hl=en">[Google Scholar]</a>
-      <a href="mailto:anqi.li@sjtu.edu.cn">[Email]</a>
+      <a href="https://scholar.google.com/citations?user=WLFHu5cAAAAJ&hl=en">Google Scholar</a><span aria-hidden="true">|</span>
+      <a href="mailto:anqi.li@sjtu.edu.cn">Email</a><span aria-hidden="true">|</span>
+      <a href="https://github.com/lianqi1008">GitHub</a>
     </p>
   </div>
+  <img class="academic-portrait" src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Anqi Li" width="150" height="150" />
 </div>
-
-## About Me
 
 I am a second-year Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.
 

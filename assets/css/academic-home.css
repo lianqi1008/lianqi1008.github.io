@@ -65,7 +65,7 @@ a:focus-visible {
   outline-offset: 3px;
 }
 .post-header {
-  margin-bottom: 12px;
+  display: none;
 }
 .post-header .post-title {
   margin: 0;
@@ -81,13 +81,31 @@ a:focus-visible {
 }
 .academic-intro {
   display: flex;
-  align-items: center;
-  gap: 24px;
-  margin-bottom: 1.2em;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+.academic-identity {
+  min-width: 0;
+}
+.post .academic-name {
+  margin: 0 0 8px;
+  color: #4c5255;
+  font:
+    400 2rem/1.2 Lato,
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+.academic-name-cn {
+  font-family: STFangsong, FangSong, "Songti SC", serif;
+  font-size: 20pt;
 }
 .academic-portrait {
-  width: 120px;
-  height: 120px;
+  flex: 0 0 auto;
+  width: 150px;
+  height: 150px;
   border-radius: 10px;
   object-fit: cover;
 }
@@ -318,11 +336,19 @@ a:focus-visible {
     padding: 16px 18px;
   }
   .academic-intro {
-    flex-direction: column;
-    gap: 12px;
+    gap: 16px;
   }
-  .post-header .post-title {
+  .post .academic-name {
     font-size: 1.8rem;
+  }
+  .academic-name-cn {
+    display: inline-block;
+    font-size: 1.4rem;
+  }
+  .academic-portrait {
+    width: clamp(80px, 23vw, 150px);
+    height: auto;
+    aspect-ratio: 1;
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
