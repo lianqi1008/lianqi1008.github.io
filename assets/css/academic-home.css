@@ -103,7 +103,7 @@ a:focus-visible {
   float: right;
   margin: 0 0 16px 24px;
   width: 180px;
-  height: 120px;
+  height: auto;
   border-radius: 10px;
   object-fit: contain;
 }
@@ -231,9 +231,9 @@ a:focus-visible {
 }
 .publications ol.bibliography > li .abbr abbr {
   position: absolute;
-  top: 8px;
+  top: 2px;
   right: auto;
-  left: 8px;
+  left: 2px;
   z-index: 1;
   display: inline-block;
   width: auto !important;
@@ -245,9 +245,10 @@ a:focus-visible {
   border-radius: 4px !important;
   background-color: #448dcc !important; /* Override inline venue colors. */
   color: #fff;
-  font:
-    600 12px/1.4 Arial,
-    sans-serif;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1.4;
   text-align: center;
   text-decoration: none;
   white-space: nowrap;
@@ -331,7 +332,6 @@ a:focus-visible {
     margin-left: 16px;
     width: clamp(100px, 30vw, 180px);
     height: auto;
-    aspect-ratio: 3 / 2;
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
