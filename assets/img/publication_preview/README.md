@@ -1,18 +1,14 @@
 # Publication preview sources
 
-Homepage previews use figures from the corresponding papers. KDD and ICLR previews retain complete case images, reconstruction comparisons, or experimental plots. Scientific images and results are unchanged; framework figures and earlier cropped previews remain available for reference.
+The selected publication previews use figures from their papers. Images are kept in the repository so the site build does not depend on external image requests.
 
-| Preview                           | Source                                                                                                          | Selection                                                                                                                              |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| `hi-guard-content-example.jpg`    | https://arxiv.org/html/2508.03296v2/framework7.png                                                              | Input note example from Figure 2, cropped from the top middle of the framework; this is an illustrative input, not a model prediction. |
-| `control-gic-reconstruction.jpg`  | https://arxiv.org/html/2406.00758v4/kodim07_Origin.png and https://arxiv.org/html/2406.00758v4/kodim07_Ours.png | Original and Control-GIC reconstruction from the paper's visual comparison, placed side by side with labels.                           |
-| `flowcut-token-visualization.jpg` | https://arxiv.org/html/2505.19536v3/sup_img/select.jpg                                                          | First two examples of Figure 11, preserving the original image and the 192/128/64-token visualizations.                                |
-| `video-token-visualization.jpg`   | https://arxiv.org/html/2603.21957v1/jobs.png                                                                    | First three frame columns of Figure S3's token-reduction visualization, preserving both rows and colored token overlays.               |
-| `uninote-retrieval-examples.jpg`  | https://arxiv.org/html/2605.29287v2/fig1.png                                                                    | Right-hand application examples from Figure 1; excludes the model architecture.                                                        |
-| `mcm-reconstruction.jpg`          | https://arxiv.org/html/2306.15561v1/mask_ratio.png                                                              | Figure 13's original mask-and-reconstruct visualization across bitrate settings.                                                       |
+| Preview                           | Source                                                              | Selection                                                                 |
+| --------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `hi-guard-architecture.jpg`       | https://arxiv.org/html/2508.03296v2/framework7.png                  | Complete framework figure.                                                |
+| `control-gic-figure9b.jpg`        | https://arxiv.org/html/2406.00758v4/1_4_0.3864542643229167_crop.png | Figure 9(b), Control-GIC reconstruction at the indicated bitrate.         |
+| `flowcut-token-visualization.jpg` | https://arxiv.org/html/2505.19536v3/sup_img/select.jpg              | First two examples of Figure 11 with the 192/128/64-token visualizations. |
+| `video-token-figure1b.jpg`        | https://arxiv.org/html/2603.21957v1/unified-111403.png              | Figure 1(b), the unified spatiotemporal compression method.               |
+| `uninote-framework.jpg`           | https://arxiv.org/html/2605.29287v2/fig1.png                        | Complete framework figure.                                                |
+| `mcm-reconstruction.jpg`          | https://arxiv.org/html/2306.15561v1/mask_ratio.png                  | Figure 13 mask-and-reconstruct visualization across bitrate settings.     |
 
-| Preview                             | Source                                                                                          | Selection                                                                                                                              |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| `hi-guard-case-studies.jpg`         | https://arxiv.org/html/2508.03296v2/note1.png and https://arxiv.org/html/2508.03296v2/note2.png | Complete input images from the two case studies, with the original anonymization preserved; no image regions removed.                  |
-| `control-gic-visual-comparison.jpg` | https://arxiv.org/html/2406.00758v4#S4.F16                                                      | Both scenes from Figure 16, showing complete Original, Mao et al., and Control-GIC images; excludes the separate zoomed detail panels. |
-| `uninote-dimensions.jpg`            | https://arxiv.org/html/2605.29287v2/matry.svg                                                   | Complete Figure 4 showing feature dimension, efficiency, and recall comparisons.                                                       |
+Other preview assets in this directory are retained reference images from earlier versions.

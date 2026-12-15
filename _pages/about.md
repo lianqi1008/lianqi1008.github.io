@@ -20,7 +20,7 @@ latest_posts:
 ---
 
 <div class="academic-intro">
-  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-6533.jpg' | relative_url }}" alt="Anqi Li" width="150" height="150" />
+  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-6533.jpg' | relative_url }}" alt="Anqi Li" width="180" height="120" />
   <div class="academic-identity">
     <h1 class="academic-name">{{ site.first_name }} {{ site.last_name }} <span class="academic-name-cn">(李安琪)</span></h1>
     <p class="intro-links">

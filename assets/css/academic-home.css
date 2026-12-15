@@ -102,8 +102,8 @@ a:focus-visible {
 .academic-portrait {
   float: right;
   margin: 0 0 16px 24px;
-  width: 150px;
-  height: 150px;
+  width: 180px;
+  height: 120px;
   border-radius: 10px;
   object-fit: cover;
 }
@@ -186,6 +186,10 @@ a:focus-visible {
 }
 .publication-note {
   font-size: 0.9em;
+}
+.publications {
+  width: calc(100% + 80px);
+  max-width: 980px;
 }
 .publications ol.bibliography {
   list-style: none;
@@ -325,9 +329,9 @@ a:focus-visible {
   }
   .academic-portrait {
     margin-left: 16px;
-    width: clamp(80px, 23vw, 150px);
+    width: clamp(100px, 30vw, 180px);
     height: auto;
-    aspect-ratio: 1;
+    aspect-ratio: 3 / 2;
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
@@ -340,6 +344,9 @@ a:focus-visible {
   }
   .experience-date {
     grid-column: 2;
+  }
+  .publications {
+    width: auto;
   }
   .publications ol.bibliography > li > .row {
     flex-direction: column;
