@@ -1,0 +1,12 @@
+# Publication preview sources
+
+Homepage previews use figures from the corresponding papers. Cropping and resizing only remove unrelated panels; the scientific images and results are unchanged. The older architecture previews remain available for reference.
+
+| Preview                           | Source                                                                                                          | Selection                                                                                                                              |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `hi-guard-content-example.jpg`    | https://arxiv.org/html/2508.03296v2/framework7.png                                                              | Input note example from Figure 2, cropped from the top middle of the framework; this is an illustrative input, not a model prediction. |
+| `control-gic-reconstruction.jpg`  | https://arxiv.org/html/2406.00758v4/kodim07_Origin.png and https://arxiv.org/html/2406.00758v4/kodim07_Ours.png | Original and Control-GIC reconstruction from the paper's visual comparison, placed side by side with labels.                           |
+| `flowcut-token-visualization.jpg` | https://arxiv.org/html/2505.19536v3/sup_img/select.jpg                                                          | First two examples of Figure 11, preserving the original image and the 192/128/64-token visualizations.                                |
+| `video-token-visualization.jpg`   | https://arxiv.org/html/2603.21957v1/jobs.png                                                                    | First three frame columns of Figure S3's token-reduction visualization, preserving both rows and colored token overlays.               |
+| `uninote-retrieval-examples.jpg`  | https://arxiv.org/html/2605.29287v2/fig1.png                                                                    | Right-hand application examples from Figure 1; excludes the model architecture.                                                        |
+| `mcm-reconstruction.jpg`          | https://arxiv.org/html/2306.15561v1/mask_ratio.png                                                              | Figure 13's original mask-and-reconstruct visualization across bitrate settings.                                                       |
