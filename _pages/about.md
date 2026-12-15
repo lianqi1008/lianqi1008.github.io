@@ -20,7 +20,7 @@ latest_posts:
 ---
 
 <div class="academic-intro">
-  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-6533-full.jpg' | relative_url }}" alt="Anqi Li" width="180" height="105" />
+  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-seaside.jpg' | relative_url }}" alt="Anqi Li" width="1600" height="954" />
   <div class="academic-identity">
     <h1 class="academic-name">{{ site.first_name }} {{ site.last_name }} <span class="academic-name-cn">(李安琪)</span></h1>
     <p class="intro-links">
@@ -33,7 +33,10 @@ latest_posts:
 
 I am a second-year Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.
 
-My research focuses on multimodal models and agentic generation, with an interest in multimodal understanding and agent-driven visual content creation.
+Previously, I worked on LLM post-training. My current research focuses on multimodal models and agentic generation, with particular interests in:
+
+- **Multimodal understanding**
+- **Agent-driven visual content creation**
 
 {% comment %}
 

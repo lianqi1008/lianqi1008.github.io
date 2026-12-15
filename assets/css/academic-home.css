@@ -80,9 +80,17 @@ a:focus-visible {
   display: none;
 }
 .academic-intro {
+  --portrait-height: 104.625px;
+  --portrait-width: calc(var(--portrait-height) * 1600 / 954);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--portrait-width);
+  column-gap: 24px;
+  align-items: start;
   margin-bottom: 16px;
 }
 .academic-identity {
+  grid-column: 1;
+  grid-row: 1;
   min-width: 0;
 }
 .post .academic-name {
@@ -98,12 +106,14 @@ a:focus-visible {
   font-family: STFangsong, FangSong, "Songti SC", serif;
   font-size: 20pt;
 }
-/* Let the biography fill the space below the links alongside the portrait. */
+/* Keep the portrait in the header so every biography line has the same width. */
 .academic-portrait {
-  float: right;
-  margin: 0 0 16px 24px;
-  width: 180px;
-  height: auto;
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  transform: translateY(-8px);
+  width: var(--portrait-width);
+  height: var(--portrait-height);
   border-radius: 10px;
   object-fit: contain;
 }
@@ -329,10 +339,14 @@ a:focus-visible {
     display: inline-block;
     font-size: 1.4rem;
   }
+  .academic-intro {
+    --portrait-height: clamp(58.125px, 17.4375vw, 104.625px);
+    column-gap: 16px;
+  }
   .academic-portrait {
-    margin-left: 16px;
-    width: clamp(100px, 30vw, 180px);
-    height: auto;
+    transform: none;
+    width: var(--portrait-width);
+    height: var(--portrait-height);
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
