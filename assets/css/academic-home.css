@@ -32,7 +32,7 @@ body {
   box-sizing: border-box;
   max-width: 960px;
   margin: 0 auto;
-  padding: 20px 12px 32px;
+  padding: 8px 12px 32px;
   background: #fff;
   color: #4c5255;
   font:
@@ -41,11 +41,21 @@ body {
     Helvetica,
     sans-serif;
 }
+body.fixed-top-nav {
+  padding-top: 8px;
+}
 body > header,
 body > footer {
   display: none;
 }
-body > .container[role="main"] {
+/* Override the navigation spacing in the theme's important utility layer. */
+@layer utilities {
+  body > .container.mt-5 {
+    margin-top: 0 !important;
+  }
+}
+body > .container[role="main"],
+body > .container.mt-5 {
   width: 100%;
   max-width: 900px;
   margin: 0 !important;
@@ -103,12 +113,13 @@ a:focus-visible {
 /* Let the biography use the space beside the portrait. */
 .academic-portrait {
   float: right;
-  margin: 0 0 12px 24px;
-  transform: translateY(-8px);
+  margin: 6px 0 12px 24px;
+  transform: none;
   width: var(--portrait-width);
   height: var(--portrait-height);
   border-radius: 10px;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center bottom;
 }
 .advisor-name {
   white-space: nowrap;
@@ -326,7 +337,7 @@ a:focus-visible {
 @media (max-width: 768px) {
   body {
     margin: 0 auto;
-    padding: 16px 18px;
+    padding: 8px 18px;
   }
   .post .academic-name {
     font-size: 1.8rem;
