@@ -184,7 +184,8 @@ a:focus-visible {
 .experience-date {
   grid-column: 2;
 }
-.publication-note {
+.post .publication-note {
+  margin-bottom: 0.5rem;
   font-size: 0.9em;
 }
 .publications {
