@@ -103,7 +103,7 @@ a:focus-visible {
   float: right;
   margin: 0 0 16px 24px;
   width: 180px;
-  height: 144px;
+  height: 120px;
   border-radius: 10px;
   object-fit: cover;
 }
@@ -331,7 +331,7 @@ a:focus-visible {
     margin-left: 16px;
     width: clamp(100px, 30vw, 180px);
     height: auto;
-    aspect-ratio: 5 / 4;
+    aspect-ratio: 3 / 2;
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
