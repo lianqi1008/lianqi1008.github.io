@@ -80,7 +80,7 @@ a:focus-visible {
   display: none;
 }
 .academic-intro {
-  --portrait-width: 117px;
+  --portrait-width: 130px;
   --portrait-height: calc(var(--portrait-width) * 998 / 900);
   margin-bottom: 16px;
 }
@@ -336,7 +336,7 @@ a:focus-visible {
     font-size: 1.4rem;
   }
   .academic-intro {
-    --portrait-width: clamp(65px, 19.5vw, 117px);
+    --portrait-width: clamp(72px, 21.5vw, 130px);
   }
   .academic-portrait {
     margin-left: 16px;
