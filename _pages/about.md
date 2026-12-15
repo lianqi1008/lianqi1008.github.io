@@ -20,6 +20,7 @@ latest_posts:
 ---
 
 <div class="academic-intro">
+  <img class="academic-portrait" src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Anqi Li" width="150" height="150" />
   <div class="academic-identity">
     <h1 class="academic-name">{{ site.first_name }} {{ site.last_name }} <span class="academic-name-cn">(李安琪)</span></h1>
     <p class="intro-links">
@@ -28,7 +29,6 @@ latest_posts:
       <a href="https://github.com/lianqi1008">GitHub</a>
     </p>
   </div>
-  <img class="academic-portrait" src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Anqi Li" width="150" height="150" />
 </div>
 
 I am a second-year Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.

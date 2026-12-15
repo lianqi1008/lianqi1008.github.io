@@ -80,10 +80,6 @@ a:focus-visible {
   display: none;
 }
 .academic-intro {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 20px;
   margin-bottom: 16px;
 }
 .academic-identity {
@@ -102,8 +98,10 @@ a:focus-visible {
   font-family: STFangsong, FangSong, "Songti SC", serif;
   font-size: 20pt;
 }
+/* Let the biography fill the space below the links alongside the portrait. */
 .academic-portrait {
-  flex: 0 0 auto;
+  float: right;
+  margin: 0 0 16px 24px;
   width: 150px;
   height: 150px;
   border-radius: 10px;
@@ -112,7 +110,8 @@ a:focus-visible {
 .post p {
   margin: 0 0 1rem;
 }
-.intro-links {
+.post .intro-links {
+  margin-bottom: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0 8px;
@@ -335,9 +334,6 @@ a:focus-visible {
     margin: 0 auto;
     padding: 16px 18px;
   }
-  .academic-intro {
-    gap: 16px;
-  }
   .post .academic-name {
     font-size: 1.8rem;
   }
@@ -346,6 +342,7 @@ a:focus-visible {
     font-size: 1.4rem;
   }
   .academic-portrait {
+    margin-left: 16px;
     width: clamp(80px, 23vw, 150px);
     height: auto;
     aspect-ratio: 1;
