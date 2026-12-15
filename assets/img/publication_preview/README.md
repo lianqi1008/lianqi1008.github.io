@@ -1,6 +1,6 @@
 # Publication preview sources
 
-Homepage previews use figures from the corresponding papers. Cropping and resizing only remove unrelated panels; the scientific images and results are unchanged. The older architecture previews remain available for reference.
+Homepage previews use figures from the corresponding papers. KDD and ICLR previews retain complete case images, reconstruction comparisons, or experimental plots. Scientific images and results are unchanged; framework figures and earlier cropped previews remain available for reference.
 
 | Preview                           | Source                                                                                                          | Selection                                                                                                                              |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -10,3 +10,9 @@ Homepage previews use figures from the corresponding papers. Cropping and resizi
 | `video-token-visualization.jpg`   | https://arxiv.org/html/2603.21957v1/jobs.png                                                                    | First three frame columns of Figure S3's token-reduction visualization, preserving both rows and colored token overlays.               |
 | `uninote-retrieval-examples.jpg`  | https://arxiv.org/html/2605.29287v2/fig1.png                                                                    | Right-hand application examples from Figure 1; excludes the model architecture.                                                        |
 | `mcm-reconstruction.jpg`          | https://arxiv.org/html/2306.15561v1/mask_ratio.png                                                              | Figure 13's original mask-and-reconstruct visualization across bitrate settings.                                                       |
+
+| Preview                             | Source                                                                                          | Selection                                                                                                                              |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `hi-guard-case-studies.jpg`         | https://arxiv.org/html/2508.03296v2/note1.png and https://arxiv.org/html/2508.03296v2/note2.png | Complete input images from the two case studies, with the original anonymization preserved; no image regions removed.                  |
+| `control-gic-visual-comparison.jpg` | https://arxiv.org/html/2406.00758v4#S4.F16                                                      | Both scenes from Figure 16, showing complete Original, Mao et al., and Control-GIC images; excludes the separate zoomed detail panels. |
+| `uninote-dimensions.jpg`            | https://arxiv.org/html/2605.29287v2/matry.svg                                                   | Complete Figure 4 showing feature dimension, efficiency, and recall comparisons.                                                       |
