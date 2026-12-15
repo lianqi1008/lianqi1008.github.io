@@ -20,7 +20,7 @@ latest_posts:
 ---
 
 <div class="academic-intro">
-  <img class="academic-portrait" src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Anqi Li" width="150" height="150" />
+  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-6533.jpg' | relative_url }}" alt="Anqi Li" width="150" height="150" />
   <div class="academic-identity">
     <h1 class="academic-name">{{ site.first_name }} {{ site.last_name }} <span class="academic-name-cn">(李安琪)</span></h1>
     <p class="intro-links">
@@ -109,13 +109,6 @@ My research focuses on multimodal models and agentic generation, with an interes
 ## Services
 
 - Reviewer, ECCV 2026
-
-<div class="visitor-map">
-  <a class="visitor-map-widget" href="https://mapmyvisitors.com/web/1c7jt" target="_blank" rel="noopener noreferrer" aria-label="View visitor map and statistics">
-    <img src="https://mapmyvisitors.com/map.png?d=bAefpmVuRiVpGsSfQjKwQGdUZ9Y8uxzWP_XtyVb97DA&amp;cl=ffffff" alt="Visitor map" width="300" height="150" loading="lazy" />
-  </a>
-  <a href="https://mapmyvisitors.com/web/1c7jt" target="_blank" rel="noopener noreferrer">Visitor statistics</a>
-</div>
 
 <!-- GoatCounter page-view counter (private dashboard at https://YOURCODE.goatcounter.com) -->
 <script data-goatcounter="https://lianqi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

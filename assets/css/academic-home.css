@@ -311,24 +311,6 @@ a:focus-visible {
   display: block;
   margin-top: 0.8em;
 }
-.visitor-map {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5em;
-  justify-content: center;
-  margin-top: 2em;
-}
-.visitor-map-widget {
-  width: 300px;
-  max-width: 100%;
-  display: block;
-}
-.visitor-map-widget img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
 @media (max-width: 768px) {
   body {
     margin: 0 auto;
