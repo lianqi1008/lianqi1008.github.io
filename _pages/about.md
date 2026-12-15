@@ -20,7 +20,7 @@ latest_posts:
 ---
 
 <div class="academic-intro">
-  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-seaside.jpg' | relative_url }}" alt="Anqi Li" width="1600" height="954" />
+  <img class="academic-portrait" src="{{ '/assets/img/profile-photo-seaside.jpg' | relative_url }}" alt="Anqi Li" width="900" height="998" />
   <div class="academic-identity">
     <h1 class="academic-name">{{ site.first_name }} {{ site.last_name }} <span class="academic-name-cn">(李安琪)</span></h1>
     <p class="intro-links">
@@ -31,12 +31,12 @@ latest_posts:
   </div>
 </div>
 
-I am a second-year Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and Prof. Wenjun Zhang.
+I am a second-year Ph.D. student at Shanghai Jiao Tong University, advised by Prof. Guo Lu and <span class="advisor-name">Prof. Wenjun Zhang</span>.
 
-Previously, I worked on LLM post-training. My current research focuses on multimodal models and agentic generation, with particular interests in:
+Previously, I worked on VLM post-training. My current research focuses on:
 
-- **Multimodal understanding**
-- **Agent-driven visual content creation**
+- Video generation
+- Agentic training
 
 {% comment %}
 
@@ -53,7 +53,7 @@ Previously, I worked on LLM post-training. My current research focuses on multim
     <div class="experience-body">
       <div class="experience-org"><strong>Shanghai Jiao Tong University</strong></div>
       <div class="experience-role">Ph.D. in Information and Communication Engineering</div>
-      <div class="experience-details">Advisors: Prof. Guo Lu and Prof. Wenjun Zhang</div>
+      <div class="experience-details">Advisors: Prof. Guo Lu and <span class="advisor-name">Prof. Wenjun Zhang</span></div>
     </div>
     <div class="experience-date">Sep 2025 – Present</div>
   </div>

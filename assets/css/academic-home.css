@@ -80,17 +80,11 @@ a:focus-visible {
   display: none;
 }
 .academic-intro {
-  --portrait-height: 104.625px;
-  --portrait-width: calc(var(--portrait-height) * 1600 / 954);
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--portrait-width);
-  column-gap: 24px;
-  align-items: start;
+  --portrait-width: 117px;
+  --portrait-height: calc(var(--portrait-width) * 998 / 900);
   margin-bottom: 16px;
 }
 .academic-identity {
-  grid-column: 1;
-  grid-row: 1;
   min-width: 0;
 }
 .post .academic-name {
@@ -106,16 +100,18 @@ a:focus-visible {
   font-family: STFangsong, FangSong, "Songti SC", serif;
   font-size: 20pt;
 }
-/* Keep the portrait in the header so every biography line has the same width. */
+/* Let the biography use the space beside the portrait. */
 .academic-portrait {
-  grid-column: 2;
-  grid-row: 1;
-  margin: 0;
+  float: right;
+  margin: 0 0 12px 24px;
   transform: translateY(-8px);
   width: var(--portrait-width);
   height: var(--portrait-height);
   border-radius: 10px;
   object-fit: contain;
+}
+.advisor-name {
+  white-space: nowrap;
 }
 .post p {
   margin: 0 0 1rem;
@@ -242,9 +238,9 @@ a:focus-visible {
 }
 .publications ol.bibliography > li .abbr abbr {
   position: absolute;
-  top: 2px;
+  top: 0;
   right: auto;
-  left: 2px;
+  left: 0;
   z-index: 1;
   display: inline-block;
   width: auto !important;
@@ -340,10 +336,10 @@ a:focus-visible {
     font-size: 1.4rem;
   }
   .academic-intro {
-    --portrait-height: clamp(58.125px, 17.4375vw, 104.625px);
-    column-gap: 16px;
+    --portrait-width: clamp(65px, 19.5vw, 117px);
   }
   .academic-portrait {
+    margin-left: 16px;
     transform: none;
     width: var(--portrait-width);
     height: var(--portrait-height);
