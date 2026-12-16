@@ -90,8 +90,7 @@ a:focus-visible {
   display: none;
 }
 .academic-intro {
-  --portrait-width: 130px;
-  --portrait-height: calc(var(--portrait-width) * 998 / 900);
+  --portrait-width: 145px;
   margin-bottom: 16px;
 }
 .academic-identity {
@@ -116,7 +115,7 @@ a:focus-visible {
   margin: 6px 0 12px 24px;
   transform: none;
   width: var(--portrait-width);
-  height: var(--portrait-height);
+  height: auto;
   border-radius: 10px;
   object-fit: cover;
   object-position: center bottom;
@@ -347,13 +346,13 @@ a:focus-visible {
     font-size: 1.4rem;
   }
   .academic-intro {
-    --portrait-width: clamp(72px, 21.5vw, 130px);
+    --portrait-width: clamp(80px, 23.5vw, 145px);
   }
   .academic-portrait {
     margin-left: 16px;
     transform: none;
     width: var(--portrait-width);
-    height: var(--portrait-height);
+    height: auto;
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
