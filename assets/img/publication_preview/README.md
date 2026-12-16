@@ -10,5 +10,3 @@ The selected publication previews use figures from their papers. Images are kept
 | `video-token-figure1-complete.jpg`  | https://arxiv.org/pdf/2603.21957                       | PDF page 1, Figure 1(a–c), retaining method comparisons, video question-answering, and panel captions; panels (d) and (e) removed. |
 | `uninote-framework.jpg`             | https://arxiv.org/html/2605.29287v2/fig1.png           | Complete framework figure.                                                                                                         |
 | `mcm-reconstruction.jpg`            | https://arxiv.org/html/2306.15561v1/mask_ratio.png     | Figure 13 mask-and-reconstruct visualization across bitrate settings.                                                              |
-
-Other preview assets in this directory are retained reference images from earlier versions.
