@@ -32,7 +32,7 @@ body {
   box-sizing: border-box;
   max-width: 960px;
   margin: 0 auto;
-  padding: 8px 12px 32px;
+  padding: 32px 12px 32px;
   background: #fff;
   color: #4c5255;
   font:
@@ -42,7 +42,7 @@ body {
     sans-serif;
 }
 body.fixed-top-nav {
-  padding-top: 8px;
+  padding-top: 32px;
 }
 body > header,
 body > footer {
@@ -91,6 +91,7 @@ a:focus-visible {
 }
 .academic-intro {
   --portrait-width: 145px;
+  --portrait-height: calc(var(--portrait-width) * 1710 / 1200 * 0.92);
   margin-bottom: 16px;
 }
 .academic-identity {
@@ -115,7 +116,7 @@ a:focus-visible {
   margin: 6px 0 12px 24px;
   transform: none;
   width: var(--portrait-width);
-  height: auto;
+  height: var(--portrait-height);
   border-radius: 10px;
   object-fit: cover;
   object-position: center bottom;
@@ -336,7 +337,7 @@ a:focus-visible {
 @media (max-width: 768px) {
   body {
     margin: 0 auto;
-    padding: 8px 18px;
+    padding: 32px 18px 8px;
   }
   .post .academic-name {
     font-size: 1.8rem;
@@ -352,7 +353,7 @@ a:focus-visible {
     margin-left: 16px;
     transform: none;
     width: var(--portrait-width);
-    height: auto;
+    height: var(--portrait-height);
   }
   .experience-item {
     grid-template-columns: 60px minmax(0, 1fr);
