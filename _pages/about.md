@@ -112,6 +112,7 @@ Previously, I worked on VLM post-training. My current research focuses on:
 ## Services
 
 - Reviewer, ECCV 2026
+- Reviewer, CVPR 2027
 
 <!-- GoatCounter page-view counter (private dashboard at https://YOURCODE.goatcounter.com) -->
 <script data-goatcounter="https://lianqi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
